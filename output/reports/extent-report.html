@@ -1,0 +1,4504 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>ParaBank Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Functional Regression Suite</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Thursday, October 02, 2025, 11:33 am (IST)</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('author-view')">
+<a id="nav-author" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-user"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="warning" href="#"><span>Warning</span><span class="status warning"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-user"></i></a>
+<ul id="author-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">RahulShaw</a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">com.parabank.tests.ContactUsTests</a><a class="dropdown-item" href="#">com.parabank.tests.LoginTests</a><a class="dropdown-item" href="#">com.parabank.tests.OpenNewAccountTests</a><a class="dropdown-item" href="#">com.parabank.tests.ForgotLoginTests</a><a class="dropdown-item" href="#">com.parabank.tests.UiResponseTests</a><a class="dropdown-item" href="#">com.parabank.tests.FundsTransferTests</a><a class="dropdown-item" href="#">com.parabank.tests.RegistrationsTests</a><a class="dropdown-item" href="#">com.parabank.tests.AccountDetailsTests</a><a class="dropdown-item" href="#">com.parabank.tests.BillPayTests</a><a class="dropdown-item" href="#">com.parabank.tests.AccountsOverviewTests</a><a class="dropdown-item" href="#">com.parabank.tests.FindTransactionsTests</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author="RahulShaw"
+          tag="com.parabank.tests.LoginTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testSuccessfulLogin</p>
+            <p class="text-sm">
+              <span>11:33:36 am</span> / <span>00:00:01:415</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testSuccessfulLogin</h5>
+<span class='badge badge-success'>10.02.2025 11:33:36 am</span>
+<span class='badge badge-danger'>10.02.2025 11:33:37 am</span>
+<span class='badge badge-default'>00:00:01:415</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.LoginTests</span></div>
+<div class="m-t-10 m-l-5">Verify successful login with valid credentials</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:36 am</td>
+        <td>
+          Test started at: 2025-10-02T11:33:36.011819300
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:36 am</td>
+        <td>
+          Starting test: Verify successful login with valid credentials
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:36 am</td>
+        <td>
+          Entered username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:36 am</td>
+        <td>
+          Entered password: demo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Login attempt with username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Checking if Accounts Overview Page is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Checking if Accounts Overview page is displayed: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Test passed: User successfully logged in and Accounts Overview displayed.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Execution Time: 1412 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          ==== TEST PASSED: testSuccessfulLogin ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          ==== STARTING TEST: logOutTest ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author="RahulShaw"
+          tag="com.parabank.tests.LoginTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">logOutTest</p>
+            <p class="text-sm">
+              <span>11:33:37 am</span> / <span>00:00:00:921</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">logOutTest</h5>
+<span class='badge badge-success'>10.02.2025 11:33:37 am</span>
+<span class='badge badge-danger'>10.02.2025 11:33:38 am</span>
+<span class='badge badge-default'>00:00:00:921</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.LoginTests</span></div>
+<div class="m-t-10 m-l-5">Verify Logout functionality </div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Test started at: 2025-10-02T11:33:37.417710800
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:37 am</td>
+        <td>
+          Clicked on Logout Button.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Checking if login form is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Logout verified successfully, Login form displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          ===== Logout Test Passed =====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Execution Time: 921 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          ==== TEST PASSED: logOutTest ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          ==== STARTING TEST: testInvalidLogin ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author="RahulShaw"
+          tag="com.parabank.tests.LoginTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testInvalidLogin</p>
+            <p class="text-sm">
+              <span>11:33:38 am</span> / <span>00:00:04:766</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testInvalidLogin</h5>
+<span class='badge badge-success'>10.02.2025 11:33:38 am</span>
+<span class='badge badge-danger'>10.02.2025 11:33:43 am</span>
+<span class='badge badge-default'>00:00:04:766</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.LoginTests</span></div>
+<div class="m-t-10 m-l-5">Verify login with invalid credentials</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Test started at: 2025-10-02T11:33:38.339759600
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Starting test: Verify login with invalid credentials
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Entered invalid username: wrongUsername
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Entered invalid password: wrongPassword
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:38 am</td>
+        <td>
+          Login attempt with invalid username and password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:39 am</td>
+        <td>
+          Not able to login with Invalid Credentials.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:33:39 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:39 am</td>
+        <td>
+          Execution Time: 677 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:39 am</td>
+        <td>
+          ==== TEST PASSED: testInvalidLogin ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:39 am</td>
+        <td>
+          Closing the browser after test execution.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:41 am</td>
+        <td>
+          Navigated to URL: https://parabank.parasoft.com/parabank/index.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:43 am</td>
+        <td>
+          ==== STARTING TEST: testForgotLoginInfoExcel ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author="RahulShaw"
+          tag="com.parabank.tests.ForgotLoginTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testForgotLoginInfoExcel</p>
+            <p class="text-sm">
+              <span>11:33:43 am</span> / <span>00:00:04:725</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testForgotLoginInfoExcel</h5>
+<span class='badge badge-success'>10.02.2025 11:33:43 am</span>
+<span class='badge badge-danger'>10.02.2025 11:33:47 am</span>
+<span class='badge badge-default'>00:00:04:725</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.ForgotLoginTests</span></div>
+<div class="m-t-10 m-l-5">Verify forgot login info functionality with multiple data sets from Excel</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:43 am</td>
+        <td>
+          Test started at: 2025-10-02T11:33:43.104506900
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:43 am</td>
+        <td>
+          Clicking on 'Forgot login info?' link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:43 am</td>
+        <td>
+          Clicked on Forgot login Info
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:43 am</td>
+        <td>
+          Filling Forgot Login Info form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:44 am</td>
+        <td>
+          Form filled with FirstName: rahul, LastName: shaw
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:44 am</td>
+        <td>
+          Clicking on 'Find My Login Info' button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:44 am</td>
+        <td>
+          Clicked on Find Login Info
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:44 am</td>
+        <td>
+          Captured message: The customer information provided could not be found.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:33:44 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:44 am</td>
+        <td>
+          Execution Time: 1707 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:44 am</td>
+        <td>
+          ==== TEST PASSED: testForgotLoginInfoExcel ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:44 am</td>
+        <td>
+          Test Completed Quiting Driver
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:46 am</td>
+        <td>
+          Navigated to URL: https://parabank.parasoft.com/parabank/index.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:47 am</td>
+        <td>
+          ==== STARTING TEST: testForgotLoginInfoExcel ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author="RahulShaw"
+          tag="com.parabank.tests.ForgotLoginTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testForgotLoginInfoExcel</p>
+            <p class="text-sm">
+              <span>11:33:47 am</span> / <span>00:00:04:514</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testForgotLoginInfoExcel</h5>
+<span class='badge badge-success'>10.02.2025 11:33:47 am</span>
+<span class='badge badge-danger'>10.02.2025 11:33:52 am</span>
+<span class='badge badge-default'>00:00:04:514</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.ForgotLoginTests</span></div>
+<div class="m-t-10 m-l-5">Verify forgot login info functionality with multiple data sets from Excel</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:47 am</td>
+        <td>
+          Test started at: 2025-10-02T11:33:47.829014300
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:47 am</td>
+        <td>
+          Clicking on 'Forgot login info?' link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:48 am</td>
+        <td>
+          Clicked on Forgot login Info
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:48 am</td>
+        <td>
+          Filling Forgot Login Info form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:49 am</td>
+        <td>
+          Form filled with FirstName: Fake, LastName: User
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:49 am</td>
+        <td>
+          Clicking on 'Find My Login Info' button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:49 am</td>
+        <td>
+          Clicked on Find Login Info
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:49 am</td>
+        <td>
+          Captured message: The customer information provided could not be found.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:33:49 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:49 am</td>
+        <td>
+          Execution Time: 1743 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:49 am</td>
+        <td>
+          ==== TEST PASSED: testForgotLoginInfoExcel ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:49 am</td>
+        <td>
+          Test Completed Quiting Driver
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:50 am</td>
+        <td>
+          Navigating to URL: https://parabank.parasoft.com/parabank/register.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:52 am</td>
+        <td>
+          ==== STARTING TEST: testCustomerRegistration ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author="RahulShaw"
+          tag="com.parabank.tests.RegistrationsTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testCustomerRegistration</p>
+            <p class="text-sm">
+              <span>11:33:52 am</span> / <span>00:00:05:027</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testCustomerRegistration</h5>
+<span class='badge badge-success'>10.02.2025 11:33:52 am</span>
+<span class='badge badge-danger'>10.02.2025 11:33:57 am</span>
+<span class='badge badge-default'>00:00:05:027</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.RegistrationsTests</span></div>
+<div class="m-t-10 m-l-5">Verify new customer registration with multiple data sets from Excel</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:52 am</td>
+        <td>
+          Test started at: 2025-10-02T11:33:52.343224700
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:52 am</td>
+        <td>
+          Entered First Name: John
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:52 am</td>
+        <td>
+          Entered Last Name: Doe
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:52 am</td>
+        <td>
+          Entered Address: 123 Test St
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:52 am</td>
+        <td>
+          Entered City: New York
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:52 am</td>
+        <td>
+          Entered State: NY
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:53 am</td>
+        <td>
+          Entered Zip Code: 10001
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:53 am</td>
+        <td>
+          Entered Phone No: 9876543210
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:53 am</td>
+        <td>
+          Entered SSN: 1112233
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:53 am</td>
+        <td>
+          Entered Username: user1011759385032347
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:53 am</td>
+        <td>
+          Entered Password: Pass123
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:53 am</td>
+        <td>
+          Entered Confirm Password: Pass123
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:53 am</td>
+        <td>
+          Clicked on Registered button.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:54 am</td>
+        <td>
+          Captured Success Message: Your account was created successfully. You are now logged in.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:33:54 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:54 am</td>
+        <td>
+          Execution Time: 1856 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:54 am</td>
+        <td>
+          ==== TEST PASSED: testCustomerRegistration ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:54 am</td>
+        <td>
+          Closing the browser after test execution.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:55 am</td>
+        <td>
+          Navigating to URL: https://parabank.parasoft.com/parabank/register.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:57 am</td>
+        <td>
+          ==== STARTING TEST: testCustomerRegistration ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author="RahulShaw"
+          tag="com.parabank.tests.RegistrationsTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testCustomerRegistration</p>
+            <p class="text-sm">
+              <span>11:33:57 am</span> / <span>00:00:05:109</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testCustomerRegistration</h5>
+<span class='badge badge-success'>10.02.2025 11:33:57 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:02 am</span>
+<span class='badge badge-default'>00:00:05:109</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.RegistrationsTests</span></div>
+<div class="m-t-10 m-l-5">Verify new customer registration with multiple data sets from Excel</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:57 am</td>
+        <td>
+          Test started at: 2025-10-02T11:33:57.370159100
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:57 am</td>
+        <td>
+          Entered First Name: Jane
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:57 am</td>
+        <td>
+          Entered Last Name: Smith
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:57 am</td>
+        <td>
+          Entered Address: 45 Main Road
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:57 am</td>
+        <td>
+          Entered City: Boston
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:57 am</td>
+        <td>
+          Entered State: MA
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:58 am</td>
+        <td>
+          Entered Zip Code: 2118
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:58 am</td>
+        <td>
+          Entered Phone No: 9123456789
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:58 am</td>
+        <td>
+          Entered SSN: 2223344
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:58 am</td>
+        <td>
+          Entered Username: user1021759385037371
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:58 am</td>
+        <td>
+          Entered Password: Pass123
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:58 am</td>
+        <td>
+          Entered Confirm Password: Pass123
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:58 am</td>
+        <td>
+          Clicked on Registered button.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:59 am</td>
+        <td>
+          Captured Success Message: Your account was created successfully. You are now logged in.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:33:59 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:59 am</td>
+        <td>
+          Execution Time: 1828 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:59 am</td>
+        <td>
+          ==== TEST PASSED: testCustomerRegistration ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:33:59 am</td>
+        <td>
+          Closing the browser after test execution.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:00 am</td>
+        <td>
+          Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:01 am</td>
+        <td>
+          Loging with valid credentials: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:02 am</td>
+        <td>
+          Entered username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:02 am</td>
+        <td>
+          Entered password: demo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:02 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:02 am</td>
+        <td>
+          ==== STARTING TEST: testAccountsOverviewDisplay ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author="RahulShaw"
+          tag="com.parabank.tests.AccountsOverviewTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testAccountsOverviewDisplay</p>
+            <p class="text-sm">
+              <span>11:34:02 am</span> / <span>00:00:01:191</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testAccountsOverviewDisplay</h5>
+<span class='badge badge-success'>10.02.2025 11:34:02 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:03 am</span>
+<span class='badge badge-default'>00:00:01:191</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.AccountsOverviewTests</span></div>
+<div class="m-t-10 m-l-5">Verify Accounts Overview page displays correctly after login</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:02 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:02.479709700
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:03 am</td>
+        <td>
+          Checking if Accounts Overview Page is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:03 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:03 am</td>
+        <td>
+          Execution Time: 1189 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:03 am</td>
+        <td>
+          ==== TEST PASSED: testAccountsOverviewDisplay ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:03 am</td>
+        <td>
+          ==== STARTING TEST: testTotalBalanceCalculation ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author="RahulShaw"
+          tag="com.parabank.tests.AccountsOverviewTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testTotalBalanceCalculation</p>
+            <p class="text-sm">
+              <span>11:34:03 am</span> / <span>00:00:00:442</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testTotalBalanceCalculation</h5>
+<span class='badge badge-success'>10.02.2025 11:34:03 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:04 am</span>
+<span class='badge badge-default'>00:00:00:442</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.AccountsOverviewTests</span></div>
+<div class="m-t-10 m-l-5">Verify total balance equals sum of all accounts</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:03 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:03.670148900
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:03 am</td>
+        <td>
+          Calculating Sum of all the available Account balances:
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          Calculated sum of all account balances (excluding total row): 1692.6699999999996
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          Displayed total balance: 1692.67
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+           Total Balance-> 1692.67  =  Calculated Sum-> 1692.67
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          Execution Time: 439 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          ==== TEST PASSED: testTotalBalanceCalculation ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          ==== STARTING TEST: testUpdateProfile ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author="RahulShaw"
+          tag="com.parabank.tests.AccountsOverviewTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testUpdateProfile</p>
+            <p class="text-sm">
+              <span>11:34:04 am</span> / <span>00:00:01:807</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testUpdateProfile</h5>
+<span class='badge badge-success'>10.02.2025 11:34:04 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:05 am</span>
+<span class='badge badge-default'>00:00:01:807</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.AccountsOverviewTests</span></div>
+<div class="m-t-10 m-l-5">Verify update profile info</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:04.112846700
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          Clicking on Update Contact Info Link and Navigating to Update Profile Page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          Entered First Name: 45785
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:04 am</td>
+        <td>
+          Entered Phone No: hunter
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          Entered Zip Code: 789456
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          Clicked on Update Button.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          Successful Message : Your updated address and phone number have been added to the system.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          Execution Time: 1806 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          ==== TEST PASSED: testUpdateProfile ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          ==== STARTING TEST: testLoanRequest ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author="RahulShaw"
+          tag="com.parabank.tests.AccountsOverviewTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testLoanRequest</p>
+            <p class="text-sm">
+              <span>11:34:05 am</span> / <span>00:00:16:671</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testLoanRequest</h5>
+<span class='badge badge-success'>10.02.2025 11:34:05 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:22 am</span>
+<span class='badge badge-default'>00:00:16:671</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.AccountsOverviewTests</span></div>
+<div class="m-t-10 m-l-5">Verify loan request functionality</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:05.919949600
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:05 am</td>
+        <td>
+          Clicking and Navigating to Request Loan Page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:09 am</td>
+        <td>
+          Entered Loan amount: 50
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:09 am</td>
+        <td>
+          Entered Down payment amount: 50
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:09 am</td>
+        <td>
+          Selected 1 index from Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:09 am</td>
+        <td>
+          Clicked Apply
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:19 am</td>
+        <td>
+          ✅ Loan Approved: No loan status found
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:19 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:19 am</td>
+        <td>
+          Execution Time: 13652 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:19 am</td>
+        <td>
+          ==== TEST PASSED: testLoanRequest ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:19 am</td>
+        <td>
+          Test completed, Quiting driver.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:22 am</td>
+        <td>
+          ==== STARTING TEST: testOpenNewAccount ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author="RahulShaw"
+          tag="com.parabank.tests.OpenNewAccountTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testOpenNewAccount</p>
+            <p class="text-sm">
+              <span>11:34:22 am</span> / <span>00:00:07:673</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testOpenNewAccount</h5>
+<span class='badge badge-success'>10.02.2025 11:34:22 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:30 am</span>
+<span class='badge badge-default'>00:00:07:673</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.OpenNewAccountTests</span></div>
+<div class="m-t-10 m-l-5">Verify new account opening process</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:22 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:22.590386200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:22 am</td>
+        <td>
+          ===== Starting Open New Account Test =====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:22 am</td>
+        <td>
+          Loging with valid credentials: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:22 am</td>
+        <td>
+          Entered username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:22 am</td>
+        <td>
+          Entered password: demo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:23 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:23 am</td>
+        <td>
+          Checking if Accounts Overview Page is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:24 am</td>
+        <td>
+          Navigating to Open New Account page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:24 am</td>
+        <td>
+          Checking if Open New Account page heading is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:24 am</td>
+        <td>
+          Selecting account type: SAVINGS
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:24 am</td>
+        <td>
+          Selecting funding account: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:24 am</td>
+        <td>
+          Clicking 'Open New Account' button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:25 am</td>
+        <td>
+          New Account ID displayed: 13899
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:25 am</td>
+        <td>
+          New Account created with ID: 13899
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:25 am</td>
+        <td>
+          Clicking new account ID link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:25 am</td>
+        <td>
+          Checking if Account Details heading is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:25 am</td>
+        <td>
+          ===== Open New Account Test Passed =====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:25 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:25 am</td>
+        <td>
+          Execution Time: 3247 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:25 am</td>
+        <td>
+          ==== TEST PASSED: testOpenNewAccount ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:27 am</td>
+        <td>
+          Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:28 am</td>
+        <td>
+          Loging with valid credentials: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:29 am</td>
+        <td>
+          Entered username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:29 am</td>
+        <td>
+          Entered password: demo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Checking if Accounts Overview Page is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          ==== STARTING TEST: testAccountDetailsPage ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author="RahulShaw"
+          tag="com.parabank.tests.AccountDetailsTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testAccountDetailsPage</p>
+            <p class="text-sm">
+              <span>11:34:30 am</span> / <span>00:00:00:702</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testAccountDetailsPage</h5>
+<span class='badge badge-success'>10.02.2025 11:34:30 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:30 am</span>
+<span class='badge badge-default'>00:00:00:702</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.AccountDetailsTests</span></div>
+<div class="m-t-10 m-l-5">Verify Account Details page displays correctly</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:30.263866300
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Clicking first account link in Accounts Overview table
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Checking if Account Details heading is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Account Number displayed: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Account Type displayed: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Balance displayed: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Available Balance displayed: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          ===== Account Details Test Passed =====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Execution Time: 701 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          ==== TEST PASSED: testAccountDetailsPage ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          ==== STARTING TEST: testAccountActivityFiltering ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author="RahulShaw"
+          tag="com.parabank.tests.AccountDetailsTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testAccountActivityFiltering</p>
+            <p class="text-sm">
+              <span>11:34:30 am</span> / <span>00:00:04:919</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testAccountActivityFiltering</h5>
+<span class='badge badge-success'>10.02.2025 11:34:30 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:35 am</span>
+<span class='badge badge-default'>00:00:04:919</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.AccountDetailsTests</span></div>
+<div class="m-t-10 m-l-5">Verify filtering account activity by period and type</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:30.965112100
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:30 am</td>
+        <td>
+          Selecting activity period: September
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Selecting transaction type: All
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Clicking Go button to apply filters
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Transactions found for 'September - All': 9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Selecting activity period: September
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Selecting transaction type: Credit
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Clicking Go button to apply filters
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Transactions found for 'September - Credit': 9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          ===== Account Activity Filtering Test Passed =====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Execution Time: 485 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          ==== TEST PASSED: testAccountActivityFiltering ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:31 am</td>
+        <td>
+          Test completed, Quiting driver.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:32 am</td>
+        <td>
+          Navigating to URL: https://parabank.parasoft.com/parabank/index.htm 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:34 am</td>
+        <td>
+          Loging with valid credentials: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:34 am</td>
+        <td>
+          Entered username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:34 am</td>
+        <td>
+          Entered password: demo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:35 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:35 am</td>
+        <td>
+          Navigating to Transfer Funds page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:35 am</td>
+        <td>
+          ==== STARTING TEST: testValidFundsTransfer ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="15"
+          author="RahulShaw"
+          tag="com.parabank.tests.FundsTransferTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testValidFundsTransfer</p>
+            <p class="text-sm">
+              <span>11:34:35 am</span> / <span>00:00:01:715</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testValidFundsTransfer</h5>
+<span class='badge badge-success'>10.02.2025 11:34:35 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:37 am</span>
+<span class='badge badge-default'>00:00:01:715</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.FundsTransferTests</span></div>
+<div class="m-t-10 m-l-5">Verify internal funds transfer between accounts</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:35 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:35.885394500
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:35 am</td>
+        <td>
+          Entering transfer amount: 100
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:35 am</td>
+        <td>
+          Selecting From Account: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:36 am</td>
+        <td>
+          Selecting To Account: 2
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:36 am</td>
+        <td>
+          Clicking Transfer button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          Captured confirmation message: Transfer Complete!
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          $100.00 has been transferred from account #12456 to account #12567.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          Execution Time: 1154 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          ==== TEST PASSED: testValidFundsTransfer ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          Navigating to Transfer Funds page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          ==== STARTING TEST: testInvalidAmount ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="warning" test-id="16"
+          author="RahulShaw"
+          tag="com.parabank.tests.FundsTransferTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testInvalidAmount</p>
+            <p class="text-sm">
+              <span>11:34:37 am</span> / <span>00:00:01:596</span>
+              <span class="badge warning-bg log float-right">Warning</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-warning">testInvalidAmount</h5>
+<span class='badge badge-success'>10.02.2025 11:34:37 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:39 am</span>
+<span class='badge badge-default'>00:00:01:596</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.FundsTransferTests</span></div>
+<div class="m-t-10 m-l-5">Verify transfer input validation</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:37.599812
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          Entering transfer amount: -50
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          Selecting From Account: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:37 am</td>
+        <td>
+          Selecting To Account: 2
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:38 am</td>
+        <td>
+          Clicking Transfer button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log warning-bg">Warning</span></td>
+        <td>11:34:38 am</td>
+        <td>
+          Accepting negative amount for transfer.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:38 am</td>
+        <td>
+          Captured confirmation message: Transfer Complete!
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:38 am</td>
+        <td>
+          -$50.00 has been transferred from account #12456 to account #12567.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:38 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:38 am</td>
+        <td>
+          Execution Time: 1201 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:38 am</td>
+        <td>
+          ==== TEST PASSED: testInvalidAmount ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:38 am</td>
+        <td>
+          Navigating to Transfer Funds page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:39 am</td>
+        <td>
+          ==== STARTING TEST: testTransactionHistory ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="17"
+          author="RahulShaw"
+          tag="com.parabank.tests.FundsTransferTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testTransactionHistory</p>
+            <p class="text-sm">
+              <span>11:34:39 am</span> / <span>00:00:03:452</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testTransactionHistory</h5>
+<span class='badge badge-success'>10.02.2025 11:34:39 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:42 am</span>
+<span class='badge badge-default'>00:00:03:452</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.FundsTransferTests</span></div>
+<div class="m-t-10 m-l-5">Verify transfer transaction history is updated</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:39 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:39.196301500
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:39 am</td>
+        <td>
+          Navigating to Transfer Funds page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:39 am</td>
+        <td>
+          Entering transfer amount: 50
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:39 am</td>
+        <td>
+          Selecting From Account: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:39 am</td>
+        <td>
+          Selecting To Account: 2
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:40 am</td>
+        <td>
+          Clicking Transfer button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:40 am</td>
+        <td>
+          Captured confirmation message: Transfer Complete!
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:40 am</td>
+        <td>
+          $50.00 has been transferred from account #12456 to account #12567.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:40 am</td>
+        <td>
+          Navigating to Accounts Overview Page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:41 am</td>
+        <td>
+          Clicking account link at row index: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:41 am</td>
+        <td>
+          Navigating to Account Details of account: 12456
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          Number of transactions: 5
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          Latest transaction amount: $50.00
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          Execution Time: 3031 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          ==== TEST PASSED: testTransactionHistory ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          Navigating to Transfer Funds page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          ==== STARTING TEST: testInsufficientFundsTransfer ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="18"
+          author="RahulShaw"
+          tag="com.parabank.tests.FundsTransferTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testInsufficientFundsTransfer</p>
+            <p class="text-sm">
+              <span>11:34:42 am</span> / <span>00:00:05:580</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testInsufficientFundsTransfer</h5>
+<span class='badge badge-success'>10.02.2025 11:34:42 am</span>
+<span class='badge badge-danger'>10.02.2025 11:34:48 am</span>
+<span class='badge badge-default'>00:00:05:580</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.FundsTransferTests</span></div>
+<div class="m-t-10 m-l-5">Verify transfer with insufficient funds </div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:42.648085100
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:42 am</td>
+        <td>
+          Navigating to Transfer Funds page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:43 am</td>
+        <td>
+          Entering transfer amount: 99999999
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:43 am</td>
+        <td>
+          Selecting From Account: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:43 am</td>
+        <td>
+          Selecting To Account: 2
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:43 am</td>
+        <td>
+          Clicking Transfer button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:44 am</td>
+        <td>
+          Captured confirmation message: Transfer Complete!
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:44 am</td>
+        <td>
+          $99999999.00 has been transferred from account #12456 to account #12567.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:44 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:44 am</td>
+        <td>
+          Execution Time: 1543 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:44 am</td>
+        <td>
+          ==== TEST PASSED: testInsufficientFundsTransfer ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:45 am</td>
+        <td>
+          Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:47 am</td>
+        <td>
+          Loging with valid credentials: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:47 am</td>
+        <td>
+          Entered username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:47 am</td>
+        <td>
+          Entered password: demo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:48 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:48 am</td>
+        <td>
+          ==== STARTING TEST: testFindTransactionByDate ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="warning" test-id="19"
+          author="RahulShaw"
+          tag="com.parabank.tests.FindTransactionsTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testFindTransactionByDate</p>
+            <p class="text-sm">
+              <span>11:34:48 am</span> / <span>00:00:15:560</span>
+              <span class="badge warning-bg log float-right">Warning</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-warning">testFindTransactionByDate</h5>
+<span class='badge badge-success'>10.02.2025 11:34:48 am</span>
+<span class='badge badge-danger'>10.02.2025 11:35:03 am</span>
+<span class='badge badge-default'>00:00:15:560</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.FindTransactionsTests</span></div>
+<div class="m-t-10 m-l-5">Verify find transactions by Date</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:48 am</td>
+        <td>
+          Test started at: 2025-10-02T11:34:48.228635100
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:48 am</td>
+        <td>
+          Clicking on Find Transaction and Navigating to Find Transaction Page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:48 am</td>
+        <td>
+          Entered: 10-02-2025 in Find by Date
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:48 am</td>
+        <td>
+          Clicked on Find 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log warning-bg">Warning</span></td>
+        <td>11:34:58 am</td>
+        <td>
+           No transactions found for date: 10-02-2025
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:34:58 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:58 am</td>
+        <td>
+          Execution Time: 10653 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:58 am</td>
+        <td>
+          ==== TEST PASSED: testFindTransactionByDate ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:34:59 am</td>
+        <td>
+          Opening chrome browser.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:00 am</td>
+        <td>
+          Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:01 am</td>
+        <td>
+          Loging with valid credentials: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:02 am</td>
+        <td>
+          Entered username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:02 am</td>
+        <td>
+          Entered password: demo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:03 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:03 am</td>
+        <td>
+          Navigating to Bill Pay page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:03 am</td>
+        <td>
+          Checking if Bill Pay page heading is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:03 am</td>
+        <td>
+          ==== STARTING TEST: testBillPayment ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="20"
+          author="RahulShaw"
+          tag="com.parabank.tests.BillPayTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testBillPayment</p>
+            <p class="text-sm">
+              <span>11:35:03 am</span> / <span>00:00:03:106</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testBillPayment</h5>
+<span class='badge badge-success'>10.02.2025 11:35:03 am</span>
+<span class='badge badge-danger'>10.02.2025 11:35:06 am</span>
+<span class='badge badge-default'>00:00:03:106</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.BillPayTests</span></div>
+<div class="m-t-10 m-l-5">Verify bill payments using payee details from Excel</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:03 am</td>
+        <td>
+          Test started at: 2025-10-02T11:35:03.788604600
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:03 am</td>
+        <td>
+          Navigating to Bill Pay page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:04 am</td>
+        <td>
+          Checking if Bill Pay page heading is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:04 am</td>
+        <td>
+          Filling Payee details
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:04 am</td>
+        <td>
+          Entering payment amount: 100
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:05 am</td>
+        <td>
+          Selecting From Account: 0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:05 am</td>
+        <td>
+          Clicking Send Payment button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          Captured bill payment confirmation: Bill Payment Complete
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          Execution Time: 2507 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          ==== TEST PASSED: testBillPayment ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          Navigating to Bill Pay page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          Checking if Bill Pay page heading is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          ==== STARTING TEST: testBillPayment ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="21"
+          author="RahulShaw"
+          tag="com.parabank.tests.BillPayTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testBillPayment</p>
+            <p class="text-sm">
+              <span>11:35:06 am</span> / <span>00:00:02:407</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testBillPayment</h5>
+<span class='badge badge-success'>10.02.2025 11:35:06 am</span>
+<span class='badge badge-danger'>10.02.2025 11:35:09 am</span>
+<span class='badge badge-default'>00:00:02:407</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.BillPayTests</span></div>
+<div class="m-t-10 m-l-5">Verify bill payments using payee details from Excel</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          Test started at: 2025-10-02T11:35:06.894389900
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:06 am</td>
+        <td>
+          Navigating to Bill Pay page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:07 am</td>
+        <td>
+          Checking if Bill Pay page heading is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:07 am</td>
+        <td>
+          Filling Payee details
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:07 am</td>
+        <td>
+          Entering payment amount: 75
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:08 am</td>
+        <td>
+          Selecting From Account: 0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:08 am</td>
+        <td>
+          Clicking Send Payment button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:08 am</td>
+        <td>
+          Captured bill payment confirmation: Bill Payment Complete
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:35:08 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:08 am</td>
+        <td>
+          Execution Time: 1786 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:08 am</td>
+        <td>
+          ==== TEST PASSED: testBillPayment ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:08 am</td>
+        <td>
+          Navigating to Bill Pay page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:09 am</td>
+        <td>
+          Checking if Bill Pay page heading is displayed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:09 am</td>
+        <td>
+          ==== STARTING TEST: testBillPayInputValidation ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="warning" test-id="22"
+          author="RahulShaw"
+          tag="com.parabank.tests.BillPayTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testBillPayInputValidation</p>
+            <p class="text-sm">
+              <span>11:35:09 am</span> / <span>00:00:05:099</span>
+              <span class="badge warning-bg log float-right">Warning</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-warning">testBillPayInputValidation</h5>
+<span class='badge badge-success'>10.02.2025 11:35:09 am</span>
+<span class='badge badge-danger'>10.02.2025 11:35:14 am</span>
+<span class='badge badge-default'>00:00:05:099</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.BillPayTests</span></div>
+<div class="m-t-10 m-l-5">Verify bill pay input validation</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:09 am</td>
+        <td>
+          Test started at: 2025-10-02T11:35:09.301450200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:09 am</td>
+        <td>
+          Filling Payee details
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:10 am</td>
+        <td>
+          Entering payment amount: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:10 am</td>
+        <td>
+          Clicking Send Payment button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log warning-bg">Warning</span></td>
+        <td>11:35:10 am</td>
+        <td>
+          Please enter valid details: The amount cannot be empty.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:35:10 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:10 am</td>
+        <td>
+          Execution Time: 923 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:10 am</td>
+        <td>
+          ==== TEST PASSED: testBillPayInputValidation ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:11 am</td>
+        <td>
+          Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:12 am</td>
+        <td>
+          Loging with valid credentials: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:13 am</td>
+        <td>
+          Entered username: john
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:13 am</td>
+        <td>
+          Entered password: demo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:14 am</td>
+        <td>
+          Clicked on Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:14 am</td>
+        <td>
+          ==== STARTING TEST: testContactFormSubmission ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="23"
+          author="RahulShaw"
+          tag="com.parabank.tests.ContactUsTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testContactFormSubmission</p>
+            <p class="text-sm">
+              <span>11:35:14 am</span> / <span>00:00:03:277</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testContactFormSubmission</h5>
+<span class='badge badge-success'>10.02.2025 11:35:14 am</span>
+<span class='badge badge-danger'>10.02.2025 11:35:17 am</span>
+<span class='badge badge-default'>00:00:03:277</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.ContactUsTests</span></div>
+<div class="m-t-10 m-l-5">Verify contactUs form submission</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:14 am</td>
+        <td>
+          Test started at: 2025-10-02T11:35:14.401253500
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:14 am</td>
+        <td>
+          Clicked On ContactUs Link and Navigating to Contact Us page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:14 am</td>
+        <td>
+          Entered Name: John Doe
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          Entered email: john@test.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          Entered phone: 1234567890
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          Entered message: Need help with my account
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          Clicked on send
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          Confirmation Message: Thank you John Doe
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          Execution Time: 1297 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          ==== TEST PASSED: testContactFormSubmission ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:15 am</td>
+        <td>
+          Test completed, Quiting driver.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:17 am</td>
+        <td>
+          ==== STARTING TEST: testDesktopView ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="24"
+          author="RahulShaw"
+          tag="com.parabank.tests.UiResponseTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testDesktopView</p>
+            <p class="text-sm">
+              <span>11:35:17 am</span> / <span>00:00:00:995</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testDesktopView</h5>
+<span class='badge badge-success'>10.02.2025 11:35:17 am</span>
+<span class='badge badge-danger'>10.02.2025 11:35:18 am</span>
+<span class='badge badge-default'>00:00:00:995</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.UiResponseTests</span></div>
+<div class="m-t-10 m-l-5">Verify desktop responsiveness (1920x1080)</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:17 am</td>
+        <td>
+          Test started at: 2025-10-02T11:35:17.679655300
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          Testing desktop view 1920x1080
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          Execution Time: 997 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          ==== TEST PASSED: testDesktopView ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          ==== STARTING TEST: testTabletView ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="25"
+          author="RahulShaw"
+          tag="com.parabank.tests.UiResponseTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testTabletView</p>
+            <p class="text-sm">
+              <span>11:35:18 am</span> / <span>00:00:00:053</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testTabletView</h5>
+<span class='badge badge-success'>10.02.2025 11:35:18 am</span>
+<span class='badge badge-danger'>10.02.2025 11:35:18 am</span>
+<span class='badge badge-default'>00:00:00:053</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.UiResponseTests</span></div>
+<div class="m-t-10 m-l-5">Verify tablet responsiveness (1024x768)</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          Test started at: 2025-10-02T11:35:18.672279900
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          Testing tablet view 1024x768
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          Execution Time: 50 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          ==== TEST PASSED: testTabletView ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          ==== STARTING TEST: testMobileView ====
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="26"
+          author="RahulShaw"
+          tag="com.parabank.tests.UiResponseTests"
+          device="">
+          <div class="test-detail">
+            <p class="name">testMobileView</p>
+            <p class="text-sm">
+              <span>11:35:18 am</span> / <span>00:00:00:653</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testMobileView</h5>
+<span class='badge badge-success'>10.02.2025 11:35:18 am</span>
+<span class='badge badge-danger'>10.02.2025 11:35:19 am</span>
+<span class='badge badge-default'>00:00:00:653</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">RahulShaw</span>
+<span class="badge badge-pill badge-default">com.parabank.tests.UiResponseTests</span></div>
+<div class="m-t-10 m-l-5">Verify mobile responsiveness (375x812)</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:18 am</td>
+        <td>
+          Test started at: 2025-10-02T11:35:18.725888
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:19 am</td>
+        <td>
+          Testing mobile view 375x812
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>11:35:19 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:19 am</td>
+        <td>
+          Execution Time: 408 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:19 am</td>
+        <td>
+          ==== TEST PASSED: testMobileView ====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:35:19 am</td>
+        <td>
+          === Finished Test Suite: Chrome Test ===
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">11</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">com.parabank.tests.ContactUsTests</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.ContactUsTests</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:14 am</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>testContactFormSubmission</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>3</span>
+</span>
+<p class="name">com.parabank.tests.LoginTests</p>
+<p class="duration text-sm">3 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.LoginTests</h4>
+<span status="pass" class='badge log pass-bg'>3 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:36 am</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>testSuccessfulLogin</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:37 am</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>logOutTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:38 am</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>testInvalidLogin</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">com.parabank.tests.OpenNewAccountTests</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.OpenNewAccountTests</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:22 am</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>testOpenNewAccount</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>2</span>
+</span>
+<p class="name">com.parabank.tests.ForgotLoginTests</p>
+<p class="duration text-sm">2 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.ForgotLoginTests</h4>
+<span status="pass" class='badge log pass-bg'>2 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:43 am</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>testForgotLoginInfoExcel</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:47 am</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>testForgotLoginInfoExcel</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>3</span>
+</span>
+<p class="name">com.parabank.tests.UiResponseTests</p>
+<p class="duration text-sm">3 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.UiResponseTests</h4>
+<span status="pass" class='badge log pass-bg'>3 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:17 am</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>testDesktopView</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:18 am</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>testTabletView</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:18 am</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>testMobileView</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>3</span>
+<span class='badge log badge-warning'>1</span>
+</span>
+<p class="name">com.parabank.tests.FundsTransferTests</p>
+<p class="duration text-sm">4 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.FundsTransferTests</h4>
+<span status="pass" class='badge log pass-bg'>3 passed</span>
+<span status="skip" class='badge log badge-warning'>1 others</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:35 am</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>testValidFundsTransfer</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="warning">
+<td><span class="badge log warning-bg">Warning</span></td>
+<td>11:34:37 am</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>testInvalidAmount</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:39 am</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>testTransactionHistory</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:42 am</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>testInsufficientFundsTransfer</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>2</span>
+</span>
+<p class="name">com.parabank.tests.RegistrationsTests</p>
+<p class="duration text-sm">2 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.RegistrationsTests</h4>
+<span status="pass" class='badge log pass-bg'>2 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:52 am</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>testCustomerRegistration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:57 am</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>testCustomerRegistration</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>2</span>
+</span>
+<p class="name">com.parabank.tests.AccountDetailsTests</p>
+<p class="duration text-sm">2 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.AccountDetailsTests</h4>
+<span status="pass" class='badge log pass-bg'>2 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:30 am</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>testAccountDetailsPage</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:30 am</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>testAccountActivityFiltering</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>2</span>
+<span class='badge log badge-warning'>1</span>
+</span>
+<p class="name">com.parabank.tests.BillPayTests</p>
+<p class="duration text-sm">3 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.BillPayTests</h4>
+<span status="pass" class='badge log pass-bg'>2 passed</span>
+<span status="skip" class='badge log badge-warning'>1 others</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:03 am</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>testBillPayment</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:06 am</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>testBillPayment</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="warning">
+<td><span class="badge log warning-bg">Warning</span></td>
+<td>11:35:09 am</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>testBillPayInputValidation</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>4</span>
+</span>
+<p class="name">com.parabank.tests.AccountsOverviewTests</p>
+<p class="duration text-sm">4 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.AccountsOverviewTests</h4>
+<span status="pass" class='badge log pass-bg'>4 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:02 am</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>testAccountsOverviewDisplay</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:03 am</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>testTotalBalanceCalculation</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:04 am</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>testUpdateProfile</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:05 am</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>testLoanRequest</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-warning'>1</span>
+</span>
+<p class="name">com.parabank.tests.FindTransactionsTests</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>com.parabank.tests.FindTransactionsTests</h4>
+<span status="skip" class='badge log badge-warning'>1 others</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="warning">
+<td><span class="badge log warning-bg">Warning</span></td>
+<td>11:34:48 am</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>testFindTransactionByDate</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="test-wrapper row view author-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Author</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>23</span>
+<span class='badge log badge-warning'>3</span>
+</span>
+<p class="name">RahulShaw</p>
+<p class="duration text-sm">26 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>RahulShaw</h4>
+<span status="pass" class='badge log pass-bg'>23 passed</span>
+<span status="skip" class='badge log badge-warning'>3 others</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:36 am</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>testSuccessfulLogin</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:37 am</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>logOutTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:38 am</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>testInvalidLogin</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:43 am</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>testForgotLoginInfoExcel</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:47 am</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>testForgotLoginInfoExcel</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:52 am</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>testCustomerRegistration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:33:57 am</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>testCustomerRegistration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:02 am</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>testAccountsOverviewDisplay</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:03 am</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>testTotalBalanceCalculation</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:04 am</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>testUpdateProfile</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:05 am</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>testLoanRequest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:22 am</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>testOpenNewAccount</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:30 am</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>testAccountDetailsPage</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:30 am</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>testAccountActivityFiltering</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:35 am</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>testValidFundsTransfer</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="warning">
+<td><span class="badge log warning-bg">Warning</span></td>
+<td>11:34:37 am</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>testInvalidAmount</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:39 am</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>testTransactionHistory</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:34:42 am</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>testInsufficientFundsTransfer</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="warning">
+<td><span class="badge log warning-bg">Warning</span></td>
+<td>11:34:48 am</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>testFindTransactionByDate</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:03 am</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>testBillPayment</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:06 am</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>testBillPayment</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="warning">
+<td><span class="badge log warning-bg">Warning</span></td>
+<td>11:35:09 am</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>testBillPayInputValidation</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:14 am</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>testContactFormSubmission</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:17 am</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>testDesktopView</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:18 am</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>testTabletView</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>11:35:18 am</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>testMobileView</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Thursday, October 02, 2025, 11:33 am (IST)</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Thursday, October 02, 2025, 11:35 am (IST)</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>23</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='88%'>
+<b>23</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='11%'>3</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='7%'><b>26</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>329</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"testSuccessfulLogin":1.415,"logOutTest":0.921,"testInvalidLogin":4.766,"testForgotLoginInfoExcel":4.725,"testForgotLoginInfoExcel":4.514,"testCustomerRegistration":5.027,"testCustomerRegistration":5.109,"testAccountsOverviewDisplay":1.191,"testTotalBalanceCalculation":0.442,"testUpdateProfile":1.807,"testLoanRequest":16.671,"testOpenNewAccount":7.673,"testAccountDetailsPage":0.702,"testAccountActivityFiltering":4.919,"testValidFundsTransfer":1.715,"testInvalidAmount":1.596,"testTransactionHistory":3.452,"testInsufficientFundsTransfer":5.58,"testFindTransactionByDate":15.56,"testBillPayment":3.106,"testBillPayment":2.407,"testBillPayInputValidation":5.099,"testContactFormSubmission":3.277,"testDesktopView":0.995,"testTabletView":0.053,"testMobileView":0.653
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 author-container">
+<div class="card">
+<div class="card-header"><p>Author</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead>
+<tbody>
+<tr>
+<td>RahulShaw</td>
+<td>23</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>88.462%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>com.parabank.tests.ContactUsTests</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.LoginTests</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.OpenNewAccountTests</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.ForgotLoginTests</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.UiResponseTests</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.FundsTransferTests</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.RegistrationsTests</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.AccountDetailsTests</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.BillPayTests</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>66.667%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.AccountsOverviewTests</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>com.parabank.tests.FindTransactionsTests</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Project</td>
+<td>ParaBank Web Automation</td>
+</tr>
+<tr>
+<td>Tester</td>
+<td>Rahul Shaw</td>
+</tr>
+<tr>
+<td>Environment</td>
+<td>QA</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td>Chrome/Firefox</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 23,
+failParent: 0,
+warningParent: 3,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 26,
+failEvents: 0,
+warningEvents: 3,
+skipEvents: 0,
+infoEvents: 326
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

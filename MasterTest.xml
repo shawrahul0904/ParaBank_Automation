@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Master Test Suite" >
+
+    <listeners>
+        <listener class-name="com.parabank.listeners.TestListener"/>
+    </listeners>
+
+    <!-- Chrome Suite -->
+    <test name="Chrome Test">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.parabank.tests.LoginTests"/>
+            <class name="com.parabank.tests.ForgotLoginTests"/>
+            <class name="com.parabank.tests.RegistrationsTests"/>
+            <class name="com.parabank.tests.AccountsOverviewTests"/>
+            <class name="com.parabank.tests.OpenNewAccountTests"/>
+            <class name="com.parabank.tests.AccountDetailsTests"/>
+
+            <class name="com.parabank.tests.FundsTransferTests"/>
+            <class name="com.parabank.tests.FindTransactionsTests"/>
+            <class name="com.parabank.tests.BillPayTests"/>
+
+
+            <class name="com.parabank.tests.ContactUsTests"/>
+            <class name="com.parabank.tests.UiResponseTests"/>
+        </classes>
+    </test>
+
+
+<!--    <test name="Firefox Test">-->
+<!--        <parameter name="browser" value="firefox"/>-->
+<!--        <classes>-->
+<!--            <class name="com.parabank.tests.AccountDetailsTests"/>-->
+<!--            <class name="com.parabank.tests.AccountsOverviewTests"/>-->
+<!--            <class name="com.parabank.tests.BillPayTests"/>-->
+<!--            <class name="com.parabank.tests.ContactUsTests"/>-->
+<!--            <class name="com.parabank.tests.FindTransactionsTests"/>-->
+<!--            <class name="com.parabank.tests.ForgotLoginTests"/>-->
+<!--            <class name="com.parabank.tests.FundsTransferTests"/>-->
+<!--            <class name="com.parabank.tests.LoginTests"/>-->
+<!--            <class name="com.parabank.tests.OpenNewAccountTests"/>-->
+<!--            <class name="com.parabank.tests.RegistrationsTests"/>-->
+<!--            <class name="com.parabank.tests.UiResponseTests"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+</suite>
