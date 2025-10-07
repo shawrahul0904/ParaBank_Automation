@@ -31,12 +31,10 @@ public class ForgotLoginTests {
                                          String city, String state, String zip, String ssn,
                                          String expectedMessage) {
         forgotLoginPage = loginPage.clickForgotLoginInfo();
-        log.info("Clicked on Forgot login Info");
 
         forgotLoginPage.fillForgotLoginForm(firstName, lastName, address, city, state, zip, ssn);
 
         forgotLoginPage.clickFindLoginInfo();
-        log.info("Clicked on Find Login Info");
 
         String actualMessage = forgotLoginPage.getSuccessMessage();
 

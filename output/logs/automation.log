@@ -3578,3 +3578,289 @@ Session ID: 423b3464c7f22d7495e831b0a651ad93
 2025-10-02 11:35:19 [main] INFO  com.parabank.tests.UiResponseTests - Testing mobile view 375x812
 2025-10-02 11:35:19 [main] INFO  com.parabank.tests.UiResponseTests - ==== TEST PASSED: testMobileView ====
 2025-10-02 11:35:19 [main] INFO  com.parabank.listeners.TestListener - === Finished Test Suite: Chrome Test ===
+2025-10-07 10:32:41 [main] INFO  com.parabank.listeners.TestListener - === Starting Test Suite: Chrome Test ===
+2025-10-07 10:32:48 [main] INFO  com.parabank.tests.LoginTests - Browser launched and navigated to URL: https://parabank.parasoft.com/parabank/index.htm
+2025-10-07 10:32:48 [main] INFO  com.parabank.tests.LoginTests - ==== STARTING TEST: testSuccessfulLogin ====
+2025-10-07 10:32:48 [main] INFO  com.parabank.tests.LoginTests - Starting test: Verify successful login with valid credentials
+2025-10-07 10:32:48 [main] DEBUG com.parabank.pages.LoginPage - Entered username: john
+2025-10-07 10:32:48 [main] DEBUG com.parabank.pages.LoginPage - Entered password: demo
+2025-10-07 10:32:49 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:32:49 [main] INFO  com.parabank.tests.LoginTests - Login attempt with username: john
+2025-10-07 10:32:49 [main] INFO  com.parabank.pages.AccountsOverviewPage - Checking if Accounts Overview Page is displayed
+2025-10-07 10:32:49 [main] INFO  com.parabank.tests.LoginTests - Checking if Accounts Overview page is displayed: true
+2025-10-07 10:32:49 [main] INFO  com.parabank.tests.LoginTests - Test passed: User successfully logged in and Accounts Overview displayed.
+2025-10-07 10:32:49 [main] INFO  com.parabank.tests.LoginTests - ==== TEST PASSED: testSuccessfulLogin ====
+2025-10-07 10:32:49 [main] INFO  com.parabank.tests.LoginTests - ==== STARTING TEST: logOutTest ====
+2025-10-07 10:32:49 [main] INFO  com.parabank.tests.LoginTests - Clicked on Logout Button.
+2025-10-07 10:32:51 [main] INFO  com.parabank.pages.LoginPage - Checking if login form is displayed
+2025-10-07 10:32:51 [main] INFO  com.parabank.tests.LoginTests - Logout verified successfully, Login form displayed
+2025-10-07 10:32:51 [main] INFO  com.parabank.tests.LoginTests - ===== Logout Test Passed =====
+2025-10-07 10:32:51 [main] INFO  com.parabank.tests.LoginTests - ==== TEST PASSED: logOutTest ====
+2025-10-07 10:32:51 [main] INFO  com.parabank.tests.LoginTests - ==== STARTING TEST: testInvalidLogin ====
+2025-10-07 10:32:51 [main] INFO  com.parabank.tests.LoginTests - Starting test: Verify login with invalid credentials
+2025-10-07 10:32:51 [main] DEBUG com.parabank.pages.LoginPage - Entered invalid username: wrongUsername
+2025-10-07 10:32:51 [main] DEBUG com.parabank.pages.LoginPage - Entered invalid password: wrongPassword
+2025-10-07 10:32:52 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:32:52 [main] INFO  com.parabank.tests.LoginTests - Login attempt with invalid username and password
+2025-10-07 10:32:52 [main] INFO  com.parabank.tests.LoginTests - Not able to login with Invalid Credentials.
+2025-10-07 10:32:52 [main] INFO  com.parabank.tests.LoginTests - ==== TEST PASSED: testInvalidLogin ====
+2025-10-07 10:32:52 [main] INFO  com.parabank.tests.LoginTests - Closing the browser after test execution.
+2025-10-07 10:32:53 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-10-07 10:32:53 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-10-07 10:32:55 [main] INFO  com.parabank.tests.ForgotLoginTests - Navigated to URL: https://parabank.parasoft.com/parabank/index.htm
+2025-10-07 10:32:56 [main] INFO  com.parabank.tests.ForgotLoginTests - ==== STARTING TEST: testForgotLoginInfoExcel ====
+2025-10-07 10:32:56 [main] INFO  com.parabank.pages.LoginPage - Clicking on 'Forgot login info?' link
+2025-10-07 10:32:58 [main] INFO  com.parabank.tests.ForgotLoginTests - Clicked on Forgot login Info
+2025-10-07 10:32:58 [main] INFO  com.parabank.pages.ForgotLoginPage - Filling Forgot Login Info form
+2025-10-07 10:32:59 [main] INFO  com.parabank.pages.ForgotLoginPage - Form filled with FirstName: rahul, LastName: shaw
+2025-10-07 10:32:59 [main] INFO  com.parabank.pages.ForgotLoginPage - Clicking on 'Find My Login Info' button
+2025-10-07 10:32:59 [main] INFO  com.parabank.tests.ForgotLoginTests - Clicked on Find Login Info
+2025-10-07 10:32:59 [main] INFO  com.parabank.pages.ForgotLoginPage - Captured message: The customer information provided could not be found.
+2025-10-07 10:32:59 [main] INFO  com.parabank.tests.ForgotLoginTests - ==== TEST PASSED: testForgotLoginInfoExcel ====
+2025-10-07 10:32:59 [main] INFO  com.parabank.tests.ForgotLoginTests - Test Completed Quiting Driver
+2025-10-07 10:33:01 [main] INFO  com.parabank.tests.ForgotLoginTests - Navigated to URL: https://parabank.parasoft.com/parabank/index.htm
+2025-10-07 10:33:03 [main] INFO  com.parabank.tests.ForgotLoginTests - ==== STARTING TEST: testForgotLoginInfoExcel ====
+2025-10-07 10:33:03 [main] INFO  com.parabank.pages.LoginPage - Clicking on 'Forgot login info?' link
+2025-10-07 10:33:03 [main] INFO  com.parabank.tests.ForgotLoginTests - Clicked on Forgot login Info
+2025-10-07 10:33:03 [main] INFO  com.parabank.pages.ForgotLoginPage - Filling Forgot Login Info form
+2025-10-07 10:33:04 [main] INFO  com.parabank.pages.ForgotLoginPage - Form filled with FirstName: Fake, LastName: User
+2025-10-07 10:33:04 [main] INFO  com.parabank.pages.ForgotLoginPage - Clicking on 'Find My Login Info' button
+2025-10-07 10:33:05 [main] INFO  com.parabank.tests.ForgotLoginTests - Clicked on Find Login Info
+2025-10-07 10:33:05 [main] INFO  com.parabank.pages.ForgotLoginPage - Captured message: The customer information provided could not be found.
+2025-10-07 10:33:05 [main] INFO  com.parabank.tests.ForgotLoginTests - ==== TEST PASSED: testForgotLoginInfoExcel ====
+2025-10-07 10:33:05 [main] INFO  com.parabank.tests.ForgotLoginTests - Test Completed Quiting Driver
+2025-10-07 10:33:05 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-10-07 10:33:05 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-10-07 10:33:06 [main] INFO  com.parabank.tests.RegistrationsTests - Navigating to URL: https://parabank.parasoft.com/parabank/register.htm
+2025-10-07 10:33:08 [main] INFO  com.parabank.tests.RegistrationsTests - ==== STARTING TEST: testCustomerRegistration ====
+2025-10-07 10:33:08 [main] DEBUG com.parabank.pages.RegistrationPage - Entered First Name: John
+2025-10-07 10:33:08 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Last Name: Doe
+2025-10-07 10:33:08 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Address: 123 Test St
+2025-10-07 10:33:08 [main] DEBUG com.parabank.pages.RegistrationPage - Entered City: New York
+2025-10-07 10:33:08 [main] DEBUG com.parabank.pages.RegistrationPage - Entered State: NY
+2025-10-07 10:33:08 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Zip Code: 10001
+2025-10-07 10:33:09 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Phone No: 9876543210
+2025-10-07 10:33:09 [main] DEBUG com.parabank.pages.RegistrationPage - Entered SSN: 1112233
+2025-10-07 10:33:09 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Username: user1011759813388401
+2025-10-07 10:33:09 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Password: Pass123
+2025-10-07 10:33:09 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Confirm Password: Pass123
+2025-10-07 10:33:10 [main] INFO  com.parabank.pages.RegistrationPage - Clicked on Registered button.
+2025-10-07 10:33:10 [main] INFO  com.parabank.tests.RegistrationsTests - Captured Success Message: Your account was created successfully. You are now logged in.
+2025-10-07 10:33:10 [main] INFO  com.parabank.tests.RegistrationsTests - ==== TEST PASSED: testCustomerRegistration ====
+2025-10-07 10:33:10 [main] INFO  com.parabank.tests.RegistrationsTests - Closing the browser after test execution.
+2025-10-07 10:33:11 [main] INFO  com.parabank.tests.RegistrationsTests - Navigating to URL: https://parabank.parasoft.com/parabank/register.htm
+2025-10-07 10:33:12 [main] INFO  com.parabank.tests.RegistrationsTests - ==== STARTING TEST: testCustomerRegistration ====
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered First Name: Jane
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Last Name: Smith
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Address: 45 Main Road
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered City: Boston
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered State: MA
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Zip Code: 2118
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Phone No: 9123456789
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered SSN: 2223344
+2025-10-07 10:33:14 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Username: user1021759813392847
+2025-10-07 10:33:15 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Password: Pass123
+2025-10-07 10:33:15 [main] DEBUG com.parabank.pages.RegistrationPage - Entered Confirm Password: Pass123
+2025-10-07 10:33:15 [main] INFO  com.parabank.pages.RegistrationPage - Clicked on Registered button.
+2025-10-07 10:33:16 [main] INFO  com.parabank.tests.RegistrationsTests - Captured Success Message: Your account was created successfully. You are now logged in.
+2025-10-07 10:33:16 [main] INFO  com.parabank.tests.RegistrationsTests - ==== TEST PASSED: testCustomerRegistration ====
+2025-10-07 10:33:16 [main] INFO  com.parabank.tests.RegistrationsTests - Closing the browser after test execution.
+2025-10-07 10:33:17 [main] INFO  com.parabank.tests.AccountsOverviewTests - Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+2025-10-07 10:33:19 [main] INFO  com.parabank.tests.AccountsOverviewTests - Loging with valid credentials: 
+2025-10-07 10:33:19 [main] DEBUG com.parabank.pages.LoginPage - Entered username: john
+2025-10-07 10:33:19 [main] DEBUG com.parabank.pages.LoginPage - Entered password: demo
+2025-10-07 10:33:20 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:33:20 [main] INFO  com.parabank.tests.AccountsOverviewTests - ==== STARTING TEST: testAccountsOverviewDisplay ====
+2025-10-07 10:33:21 [main] INFO  com.parabank.pages.AccountsOverviewPage - Checking if Accounts Overview Page is displayed
+2025-10-07 10:33:21 [main] INFO  com.parabank.tests.AccountsOverviewTests - ==== TEST PASSED: testAccountsOverviewDisplay ====
+2025-10-07 10:33:21 [main] INFO  com.parabank.tests.AccountsOverviewTests - ==== STARTING TEST: testTotalBalanceCalculation ====
+2025-10-07 10:33:21 [main] INFO  com.parabank.tests.AccountsOverviewTests - Calculating Sum of all the available Account balances:
+2025-10-07 10:33:21 [main] INFO  com.parabank.pages.AccountsOverviewPage - Calculated sum of all account balances (excluding total row): 5022.93
+2025-10-07 10:33:21 [main] INFO  com.parabank.pages.AccountsOverviewPage - Displayed total balance: 5022.93
+2025-10-07 10:33:21 [main] INFO  com.parabank.tests.AccountsOverviewTests -  Total Balance-> 5022.93  =  Calculated Sum-> 5022.93
+2025-10-07 10:33:21 [main] INFO  com.parabank.tests.AccountsOverviewTests - ==== TEST PASSED: testTotalBalanceCalculation ====
+2025-10-07 10:33:21 [main] INFO  com.parabank.tests.AccountsOverviewTests - ==== STARTING TEST: testUpdateProfile ====
+2025-10-07 10:33:21 [main] INFO  com.parabank.pages.AccountsOverviewPage - Clicking on Update Contact Info Link and Navigating to Update Profile Page
+2025-10-07 10:33:22 [main] INFO  com.parabank.pages.UpdateProfilePage - Entered First Name: 45785
+2025-10-07 10:33:22 [main] INFO  com.parabank.pages.UpdateProfilePage - Entered Phone No: hunter
+2025-10-07 10:33:22 [main] INFO  com.parabank.pages.UpdateProfilePage - Entered Zip Code: 789456
+2025-10-07 10:33:22 [main] INFO  com.parabank.pages.UpdateProfilePage - Clicked on Update Button.
+2025-10-07 10:33:23 [main] INFO  com.parabank.tests.AccountsOverviewTests - Successful Message : Your updated address and phone number have been added to the system.
+2025-10-07 10:33:23 [main] INFO  com.parabank.tests.AccountsOverviewTests - ==== TEST PASSED: testUpdateProfile ====
+2025-10-07 10:33:23 [main] INFO  com.parabank.tests.AccountsOverviewTests - ==== STARTING TEST: testLoanRequest ====
+2025-10-07 10:33:23 [main] INFO  com.parabank.pages.AccountsOverviewPage - Clicking and Navigating to Request Loan Page
+2025-10-07 10:33:24 [main] INFO  com.parabank.pages.RequestLoanPage - Entered Loan amount: 50
+2025-10-07 10:33:24 [main] INFO  com.parabank.pages.RequestLoanPage - Entered Down payment amount: 50
+2025-10-07 10:33:24 [main] INFO  com.parabank.pages.RequestLoanPage - Selected 1 index from Account dropdown
+2025-10-07 10:33:24 [main] INFO  com.parabank.pages.RequestLoanPage - Clicked Apply
+2025-10-07 10:33:44 [main] ERROR com.parabank.tests.AccountsOverviewTests -  No loan status message found!
+2025-10-07 10:33:44 [main] INFO  com.parabank.tests.AccountsOverviewTests - ==== TEST PASSED: testLoanRequest ====
+2025-10-07 10:33:44 [main] INFO  com.parabank.tests.AccountsOverviewTests - Test completed, Quiting driver.
+2025-10-07 10:33:48 [main] INFO  com.parabank.tests.OpenNewAccountTests - ==== STARTING TEST: testOpenNewAccount ====
+2025-10-07 10:33:48 [main] INFO  com.parabank.tests.OpenNewAccountTests - ===== Starting Open New Account Test =====
+2025-10-07 10:33:48 [main] INFO  com.parabank.tests.OpenNewAccountTests - Loging with valid credentials: 
+2025-10-07 10:33:48 [main] DEBUG com.parabank.pages.LoginPage - Entered username: john
+2025-10-07 10:33:48 [main] DEBUG com.parabank.pages.LoginPage - Entered password: demo
+2025-10-07 10:33:49 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:33:49 [main] INFO  com.parabank.pages.AccountsOverviewPage - Checking if Accounts Overview Page is displayed
+2025-10-07 10:33:49 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Open New Account page
+2025-10-07 10:33:50 [main] INFO  com.parabank.pages.OpenNewAccountPage - Checking if Open New Account page heading is displayed
+2025-10-07 10:33:50 [main] INFO  com.parabank.pages.OpenNewAccountPage - Selecting account type: SAVINGS
+2025-10-07 10:33:50 [main] INFO  com.parabank.pages.OpenNewAccountPage - Selecting funding account: 1
+2025-10-07 10:33:50 [main] INFO  com.parabank.pages.OpenNewAccountPage - Clicking 'Open New Account' button
+2025-10-07 10:33:51 [main] INFO  com.parabank.pages.OpenNewAccountPage - New Account ID displayed: 16563
+2025-10-07 10:33:51 [main] INFO  com.parabank.tests.OpenNewAccountTests - New Account created with ID: 16563
+2025-10-07 10:33:51 [main] INFO  com.parabank.pages.OpenNewAccountPage - Clicking new account ID link
+2025-10-07 10:33:51 [main] INFO  com.parabank.pages.AccountDetailsPage - Checking if Account Details heading is displayed
+2025-10-07 10:33:51 [main] INFO  com.parabank.tests.OpenNewAccountTests - ===== Open New Account Test Passed =====
+2025-10-07 10:33:51 [main] INFO  com.parabank.tests.OpenNewAccountTests - ==== TEST PASSED: testOpenNewAccount ====
+2025-10-07 10:33:52 [main] INFO  com.parabank.tests.AccountDetailsTests - Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+2025-10-07 10:33:54 [main] INFO  com.parabank.tests.AccountDetailsTests - Loging with valid credentials: 
+2025-10-07 10:33:54 [main] DEBUG com.parabank.pages.LoginPage - Entered username: john
+2025-10-07 10:33:55 [main] DEBUG com.parabank.pages.LoginPage - Entered password: demo
+2025-10-07 10:33:56 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:33:56 [main] INFO  com.parabank.pages.AccountsOverviewPage - Checking if Accounts Overview Page is displayed
+2025-10-07 10:33:56 [main] INFO  com.parabank.tests.AccountDetailsTests - ==== STARTING TEST: testAccountDetailsPage ====
+2025-10-07 10:33:56 [main] INFO  com.parabank.pages.AccountsOverviewPage - Clicking first account link in Accounts Overview table
+2025-10-07 10:33:56 [main] INFO  com.parabank.pages.AccountDetailsPage - Checking if Account Details heading is displayed
+2025-10-07 10:33:56 [main] INFO  com.parabank.pages.AccountDetailsPage - Account Number displayed: 
+2025-10-07 10:33:56 [main] INFO  com.parabank.pages.AccountDetailsPage - Account Type displayed: 
+2025-10-07 10:33:56 [main] INFO  com.parabank.pages.AccountDetailsPage - Balance displayed: 
+2025-10-07 10:33:57 [main] INFO  com.parabank.pages.AccountDetailsPage - Available Balance displayed: 
+2025-10-07 10:33:57 [main] INFO  com.parabank.tests.AccountDetailsTests - ===== Account Details Test Passed =====
+2025-10-07 10:33:57 [main] INFO  com.parabank.tests.AccountDetailsTests - ==== TEST PASSED: testAccountDetailsPage ====
+2025-10-07 10:33:57 [main] INFO  com.parabank.tests.AccountDetailsTests - ==== STARTING TEST: testAccountActivityFiltering ====
+2025-10-07 10:33:57 [main] INFO  com.parabank.pages.AccountDetailsPage - Selecting activity period: September
+2025-10-07 10:33:57 [main] INFO  com.parabank.pages.AccountDetailsPage - Selecting transaction type: All
+2025-10-07 10:33:57 [main] INFO  com.parabank.pages.AccountDetailsPage - Clicking Go button to apply filters
+2025-10-07 10:33:57 [main] INFO  com.parabank.tests.AccountDetailsTests - Transactions found for 'September - All': 3
+2025-10-07 10:33:57 [main] INFO  com.parabank.pages.AccountDetailsPage - Selecting activity period: September
+2025-10-07 10:33:57 [main] INFO  com.parabank.pages.AccountDetailsPage - Selecting transaction type: Credit
+2025-10-07 10:33:57 [main] INFO  com.parabank.pages.AccountDetailsPage - Clicking Go button to apply filters
+2025-10-07 10:33:57 [main] INFO  com.parabank.tests.AccountDetailsTests - Transactions found for 'September - Credit': 3
+2025-10-07 10:33:57 [main] INFO  com.parabank.tests.AccountDetailsTests - ===== Account Activity Filtering Test Passed =====
+2025-10-07 10:33:57 [main] INFO  com.parabank.tests.AccountDetailsTests - ==== TEST PASSED: testAccountActivityFiltering ====
+2025-10-07 10:33:57 [main] INFO  com.parabank.tests.AccountDetailsTests - Test completed, Quiting driver.
+2025-10-07 10:33:59 [main] INFO  com.parabank.tests.FundsTransferTests - Navigating to URL: https://parabank.parasoft.com/parabank/index.htm 
+2025-10-07 10:34:01 [main] INFO  com.parabank.tests.FundsTransferTests - Loging with valid credentials: 
+2025-10-07 10:34:01 [main] DEBUG com.parabank.pages.LoginPage - Entered username: john
+2025-10-07 10:34:01 [main] DEBUG com.parabank.pages.LoginPage - Entered password: demo
+2025-10-07 10:34:02 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:34:02 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Transfer Funds page
+2025-10-07 10:34:03 [main] INFO  com.parabank.tests.FundsTransferTests - ==== STARTING TEST: testValidFundsTransfer ====
+2025-10-07 10:34:03 [main] INFO  com.parabank.pages.TransferFundsPage - Entering transfer amount: 100
+2025-10-07 10:34:03 [main] INFO  com.parabank.pages.TransferFundsPage - Selecting From Account: 1
+2025-10-07 10:34:03 [main] INFO  com.parabank.pages.TransferFundsPage - Selecting To Account: 2
+2025-10-07 10:34:03 [main] INFO  com.parabank.pages.TransferFundsPage - Clicking Transfer button
+2025-10-07 10:34:04 [main] INFO  com.parabank.pages.TransferFundsPage - Captured confirmation message: Transfer Complete!
+2025-10-07 10:34:04 [main] INFO  com.parabank.pages.TransferFundsPage - $100.00 has been transferred from account #16230 to account #16452.
+2025-10-07 10:34:04 [main] INFO  com.parabank.tests.FundsTransferTests - ==== TEST PASSED: testValidFundsTransfer ====
+2025-10-07 10:34:04 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Transfer Funds page
+2025-10-07 10:34:05 [main] INFO  com.parabank.tests.FundsTransferTests - ==== STARTING TEST: testInvalidAmount ====
+2025-10-07 10:34:05 [main] INFO  com.parabank.pages.TransferFundsPage - Entering transfer amount: -50
+2025-10-07 10:34:05 [main] INFO  com.parabank.pages.TransferFundsPage - Selecting From Account: 1
+2025-10-07 10:34:05 [main] INFO  com.parabank.pages.TransferFundsPage - Selecting To Account: 2
+2025-10-07 10:34:05 [main] INFO  com.parabank.pages.TransferFundsPage - Clicking Transfer button
+2025-10-07 10:34:05 [main] WARN  com.parabank.tests.FundsTransferTests - Accepting negative amount for transfer.
+2025-10-07 10:34:06 [main] INFO  com.parabank.pages.TransferFundsPage - Captured confirmation message: Transfer Complete!
+2025-10-07 10:34:06 [main] INFO  com.parabank.pages.TransferFundsPage - -$50.00 has been transferred from account #16230 to account #16452.
+2025-10-07 10:34:06 [main] INFO  com.parabank.tests.FundsTransferTests - ==== TEST PASSED: testInvalidAmount ====
+2025-10-07 10:34:06 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Transfer Funds page
+2025-10-07 10:34:07 [main] INFO  com.parabank.tests.FundsTransferTests - ==== STARTING TEST: testTransactionHistory ====
+2025-10-07 10:34:07 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Transfer Funds page
+2025-10-07 10:34:07 [main] INFO  com.parabank.pages.TransferFundsPage - Entering transfer amount: 50
+2025-10-07 10:34:07 [main] INFO  com.parabank.pages.TransferFundsPage - Selecting From Account: 1
+2025-10-07 10:34:08 [main] INFO  com.parabank.pages.TransferFundsPage - Selecting To Account: 2
+2025-10-07 10:34:08 [main] INFO  com.parabank.pages.TransferFundsPage - Clicking Transfer button
+2025-10-07 10:34:08 [main] INFO  com.parabank.pages.TransferFundsPage - Captured confirmation message: Transfer Complete!
+2025-10-07 10:34:08 [main] INFO  com.parabank.pages.TransferFundsPage - $50.00 has been transferred from account #16230 to account #16452.
+2025-10-07 10:34:08 [main] INFO  com.parabank.pages.TransferFundsPage - Navigating to Accounts Overview Page
+2025-10-07 10:34:09 [main] INFO  com.parabank.pages.AccountsOverviewPage - Clicking account link at row index: 1
+2025-10-07 10:34:09 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Account Details of account: 16230
+2025-10-07 10:34:10 [main] INFO  com.parabank.pages.AccountDetailsPage - Number of transactions: 5
+2025-10-07 10:34:10 [main] INFO  com.parabank.pages.AccountDetailsPage - Latest transaction amount: $50.00
+2025-10-07 10:34:10 [main] INFO  com.parabank.tests.FundsTransferTests - ==== TEST PASSED: testTransactionHistory ====
+2025-10-07 10:34:10 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Transfer Funds page
+2025-10-07 10:34:10 [main] INFO  com.parabank.tests.FundsTransferTests - ==== STARTING TEST: testInsufficientFundsTransfer ====
+2025-10-07 10:34:10 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Transfer Funds page
+2025-10-07 10:34:11 [main] INFO  com.parabank.pages.TransferFundsPage - Entering transfer amount: 99999999
+2025-10-07 10:34:11 [main] INFO  com.parabank.pages.TransferFundsPage - Selecting From Account: 1
+2025-10-07 10:34:11 [main] INFO  com.parabank.pages.TransferFundsPage - Selecting To Account: 2
+2025-10-07 10:34:12 [main] INFO  com.parabank.pages.TransferFundsPage - Clicking Transfer button
+2025-10-07 10:34:12 [main] INFO  com.parabank.pages.TransferFundsPage - Captured confirmation message: Transfer Complete!
+2025-10-07 10:34:12 [main] INFO  com.parabank.pages.TransferFundsPage - $99999999.00 has been transferred from account #16230 to account #16452.
+2025-10-07 10:34:12 [main] INFO  com.parabank.tests.FundsTransferTests - ==== TEST PASSED: testInsufficientFundsTransfer ====
+2025-10-07 10:34:14 [main] INFO  com.parabank.tests.FindTransactionsTests - Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+2025-10-07 10:34:16 [main] INFO  com.parabank.tests.FindTransactionsTests - Loging with valid credentials: 
+2025-10-07 10:34:16 [main] DEBUG com.parabank.pages.LoginPage - Entered username: john
+2025-10-07 10:34:16 [main] DEBUG com.parabank.pages.LoginPage - Entered password: demo
+2025-10-07 10:34:17 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:34:17 [main] INFO  com.parabank.tests.FindTransactionsTests - ==== STARTING TEST: testFindTransactionByDate ====
+2025-10-07 10:34:17 [main] INFO  com.parabank.pages.AccountsOverviewPage - Clicking on Find Transaction and Navigating to Find Transaction Page
+2025-10-07 10:34:18 [main] INFO  com.parabank.pages.FindTransactionsPage - Entered: 10-07-2025 in Find by Date
+2025-10-07 10:34:18 [main] INFO  com.parabank.pages.FindTransactionsPage - Clicked on Find 
+2025-10-07 10:34:18 [main] INFO  com.parabank.tests.FindTransactionsTests -  Transactions found for date: 10-07-2025
+2025-10-07 10:34:18 [main] INFO  com.parabank.tests.FindTransactionsTests - ==== TEST PASSED: testFindTransactionByDate ====
+2025-10-07 10:34:18 [main] INFO  com.parabank.tests.BillPayTests - Opening chrome browser.
+2025-10-07 10:34:20 [main] INFO  com.parabank.tests.BillPayTests - Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+2025-10-07 10:34:22 [main] INFO  com.parabank.tests.BillPayTests - Loging with valid credentials: 
+2025-10-07 10:34:22 [main] DEBUG com.parabank.pages.LoginPage - Entered username: john
+2025-10-07 10:34:22 [main] DEBUG com.parabank.pages.LoginPage - Entered password: demo
+2025-10-07 10:34:23 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:34:23 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-10-07 10:34:23 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-10-07 10:34:23 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Bill Pay page
+2025-10-07 10:34:24 [main] INFO  com.parabank.pages.BillPayPage - Checking if Bill Pay page heading is displayed
+2025-10-07 10:34:24 [main] INFO  com.parabank.tests.BillPayTests - ==== STARTING TEST: testBillPayment ====
+2025-10-07 10:34:24 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Bill Pay page
+2025-10-07 10:34:25 [main] INFO  com.parabank.pages.BillPayPage - Checking if Bill Pay page heading is displayed
+2025-10-07 10:34:25 [main] INFO  com.parabank.pages.BillPayPage - Filling Payee details
+2025-10-07 10:34:26 [main] INFO  com.parabank.pages.BillPayPage - Entering payment amount: 100
+2025-10-07 10:34:26 [main] INFO  com.parabank.pages.BillPayPage - Selecting From Account: 0
+2025-10-07 10:34:26 [main] INFO  com.parabank.pages.BillPayPage - Clicking Send Payment button
+2025-10-07 10:34:27 [main] INFO  com.parabank.pages.BillPayPage - Captured bill payment confirmation: Bill Payment Complete
+2025-10-07 10:34:27 [main] INFO  com.parabank.tests.BillPayTests - ==== TEST PASSED: testBillPayment ====
+2025-10-07 10:34:27 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Bill Pay page
+2025-10-07 10:34:27 [main] INFO  com.parabank.pages.BillPayPage - Checking if Bill Pay page heading is displayed
+2025-10-07 10:34:27 [main] INFO  com.parabank.tests.BillPayTests - ==== STARTING TEST: testBillPayment ====
+2025-10-07 10:34:27 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Bill Pay page
+2025-10-07 10:34:28 [main] INFO  com.parabank.pages.BillPayPage - Checking if Bill Pay page heading is displayed
+2025-10-07 10:34:28 [main] INFO  com.parabank.pages.BillPayPage - Filling Payee details
+2025-10-07 10:34:29 [main] INFO  com.parabank.pages.BillPayPage - Entering payment amount: 75
+2025-10-07 10:34:29 [main] INFO  com.parabank.pages.BillPayPage - Selecting From Account: 0
+2025-10-07 10:34:29 [main] INFO  com.parabank.pages.BillPayPage - Clicking Send Payment button
+2025-10-07 10:34:30 [main] INFO  com.parabank.pages.BillPayPage - Captured bill payment confirmation: Bill Payment Complete
+2025-10-07 10:34:30 [main] INFO  com.parabank.tests.BillPayTests - ==== TEST PASSED: testBillPayment ====
+2025-10-07 10:34:30 [main] INFO  com.parabank.pages.AccountsOverviewPage - Navigating to Bill Pay page
+2025-10-07 10:34:31 [main] INFO  com.parabank.pages.BillPayPage - Checking if Bill Pay page heading is displayed
+2025-10-07 10:34:31 [main] INFO  com.parabank.tests.BillPayTests - ==== STARTING TEST: testBillPayInputValidation ====
+2025-10-07 10:34:31 [main] INFO  com.parabank.pages.BillPayPage - Filling Payee details
+2025-10-07 10:34:32 [main] INFO  com.parabank.pages.BillPayPage - Entering payment amount: 
+2025-10-07 10:34:32 [main] INFO  com.parabank.pages.BillPayPage - Clicking Send Payment button
+2025-10-07 10:34:32 [main] WARN  com.parabank.pages.BillPayPage - Please enter valid details: The amount cannot be empty.
+2025-10-07 10:34:32 [main] INFO  com.parabank.tests.BillPayTests - ==== TEST PASSED: testBillPayInputValidation ====
+2025-10-07 10:34:33 [main] INFO  com.parabank.tests.ContactUsTests - Navigating to URL: https://parabank.parasoft.com/parabank/index.htm
+2025-10-07 10:34:34 [main] INFO  com.parabank.tests.ContactUsTests - Loging with valid credentials: 
+2025-10-07 10:34:35 [main] DEBUG com.parabank.pages.LoginPage - Entered username: john
+2025-10-07 10:34:35 [main] DEBUG com.parabank.pages.LoginPage - Entered password: demo
+2025-10-07 10:34:37 [main] INFO  com.parabank.pages.LoginPage - Clicked on Login button
+2025-10-07 10:34:37 [main] INFO  com.parabank.tests.ContactUsTests - ==== STARTING TEST: testContactFormSubmission ====
+2025-10-07 10:34:37 [main] INFO  com.parabank.pages.AccountsOverviewPage - Clicked On ContactUs Link and Navigating to Contact Us page
+2025-10-07 10:34:37 [main] INFO  com.parabank.pages.ContactPage - Entered Name: John Doe
+2025-10-07 10:34:37 [main] INFO  com.parabank.pages.ContactPage - Entered email: john@test.com
+2025-10-07 10:34:37 [main] INFO  com.parabank.pages.ContactPage - Entered phone: 1234567890
+2025-10-07 10:34:38 [main] INFO  com.parabank.pages.ContactPage - Entered message: Need help with my account
+2025-10-07 10:34:39 [main] INFO  com.parabank.pages.ContactPage - Clicked on send
+2025-10-07 10:34:39 [main] INFO  com.parabank.pages.ContactPage - Confirmation Message: Thank you John Doe
+2025-10-07 10:34:39 [main] INFO  com.parabank.tests.ContactUsTests - ==== TEST PASSED: testContactFormSubmission ====
+2025-10-07 10:34:39 [main] INFO  com.parabank.tests.ContactUsTests - Test completed, Quiting driver.
+2025-10-07 10:34:43 [main] INFO  com.parabank.tests.UiResponseTests - ==== STARTING TEST: testDesktopView ====
+2025-10-07 10:34:43 [main] INFO  com.parabank.tests.UiResponseTests - Testing desktop view 1920x1080
+2025-10-07 10:34:43 [main] INFO  com.parabank.tests.UiResponseTests - ==== TEST PASSED: testDesktopView ====
+2025-10-07 10:34:43 [main] INFO  com.parabank.tests.UiResponseTests - ==== STARTING TEST: testTabletView ====
+2025-10-07 10:34:43 [main] INFO  com.parabank.tests.UiResponseTests - Testing tablet view 1024x768
+2025-10-07 10:34:43 [main] INFO  com.parabank.tests.UiResponseTests - ==== TEST PASSED: testTabletView ====
+2025-10-07 10:34:43 [main] INFO  com.parabank.tests.UiResponseTests - ==== STARTING TEST: testMobileView ====
+2025-10-07 10:34:44 [main] INFO  com.parabank.tests.UiResponseTests - Testing mobile view 375x812
+2025-10-07 10:34:44 [main] INFO  com.parabank.tests.UiResponseTests - ==== TEST PASSED: testMobileView ====
+2025-10-07 10:34:44 [main] INFO  com.parabank.listeners.TestListener - === Finished Test Suite: Chrome Test ===

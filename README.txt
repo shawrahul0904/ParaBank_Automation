@@ -87,7 +87,7 @@ Cross Browser & Parallel Testing
 - Supported Browsers: Chrome, Firefox
 - Configured via:
   - config.properties → default browser
-  - testng-parallel.xml → parallel execution
+  - MasterTest.xml → parallel execution
 
 Configurations
 --------------

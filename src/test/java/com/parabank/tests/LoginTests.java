@@ -53,8 +53,6 @@ public class LoginTests {
         Assert.assertTrue(loginPage.isLoginFormDisplayed(), "Logout failed! Login form not displayed.");
         log.info("Logout verified successfully, Login form displayed");
 
-        log.info("===== Logout Test Passed =====");
-
     }
 
     @Test(priority = 3, description = "Verify login with invalid credentials")
